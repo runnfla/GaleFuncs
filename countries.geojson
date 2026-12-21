@@ -60,6 +60,11 @@
       "type": "Feature",
       "properties": { "name": "США (Вашингтон)" },
       "geometry": { "type": "Point", "coordinates": [-77.0369, 38.9072] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Швейцария (Берн)" },
+      "geometry": { "type": "Point", "coordinates": [7.4474, 46.9480] }
     }
   ]
 }
