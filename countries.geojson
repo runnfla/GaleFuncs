@@ -65,6 +65,11 @@
       "type": "Feature",
       "properties": { "name": "Швейцария (Берн)" },
       "geometry": { "type": "Point", "coordinates": [7.4474, 46.9480] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Португалия (Лиссабон)" },
+      "geometry": { "type": "Point", "coordinates": [-9.1393, 38.7223] }
     }
   ]
 }
